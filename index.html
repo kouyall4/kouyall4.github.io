@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国家一级二级免费在线学习平台 | 智汇学堂</title>
+<meta name="description" content="智汇学堂提供国家一级二级免费在线课程学习，覆盖基础教育到职业提升的免费在线学习资源与指导服务。">
+<meta name="keywords" content="国家一级二级免费在线,免费在线学习,在线教育平台,免费课程">
+<link rel="canonical" href="https://www.zhihuixuetang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="国家一级二级免费在线学习平台 | 智汇学堂">
+<meta property="og:description" content="智汇学堂提供国家一级二级免费在线课程学习，覆盖基础教育到职业提升的免费在线学习资源与指导服务。">
+<meta property="og:url" content="https://www.zhihuixuetang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "智汇学堂",
+  "description": "智汇学堂是专注国家一级二级免费在线学习服务的一站式在线教育平台。",
+  "url": "https://www.zhihuixuetang.example/",
+  "logo": "https://www.zhihuixuetang.example/logo.png",
+  "sameAs": [],
+  "founder": {"@type": "Person", "name": "智汇学堂教研团队"},
+  "foundingDate": "2016-04-18",
+  "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+86-400-800-2026"}
+}
+</script>
+<style>
+:root{
+  --primary:#1d5fa8;
+  --primary-dark:#164a83;
+  --primary-light:#e8f1fb;
+  --accent:#f2a03d;
+  --accent-dark:#d9852a;
+  --ink:#1c2633;
+  --ink-soft:#4a5768;
+  --line:#dbe3ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,48,84,.08);
+  --shadow-hover:0 12px 32px rgba(24,48,84,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .2s;}
+a:hover{color:var(--accent-dark);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- 顶部导航 ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--primary-dark);}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--primary),#4a8fd6);
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:1px;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:1.4rem;align-items:center;}
+nav.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--primary);border-bottom-color:var(--accent);}
+.nav-cta{
+  background:var(--primary);color:#fff!important;padding:.5rem 1.1rem!important;border-radius:999px;
+  border-bottom:none!important;font-size:.9rem;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--primary-dark);color:#fff;}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.4rem .7rem;font-size:1.2rem;cursor:pointer;color:var(--primary-dark);
+}
+@media(max-width:820px){
+  .menu-toggle{display:block;}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:1rem 4vw 1.4rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;align-items:flex-start;gap:.9rem;}
+  .nav-cta{margin-top:.3rem;}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#123a66 0%,#1d5fa8 55%,#3b83c9 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;
+  max-width:640px;max-height:640px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(242,160,61,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.25;font-weight:800;letter-spacing:.5px;}
+.hero .sub{
+  margin-top:1.1rem;font-size:clamp(.98rem,1.6vw,1.12rem);
+  color:#d9e8f7;max-width:38em;
+}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .9rem;border-radius:999px;font-size:.86rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.7rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:all .22s;
+}
+.btn-primary{background:var(--accent);color:#3a2506;border-color:var(--accent);}
+.btn-primary:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(4,20,42,.4);
+  border:4px solid rgba(255,255,255,.14);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;
+  position:relative;z-index:2;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.9rem 1rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:#fff;}
+.hero-stats em{font-style:normal;font-size:.82rem;color:#c6dcf1;}
+@media(max-width:860px){
+  .hero{padding:3rem 0 3.6rem;}
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .hero-stats div:last-child{grid-column:1/-1;}
+}
+
+/* ---------- 通用 section ---------- */
+section{padding:4rem 0;}
+.section-head{max-width:720px;margin-bottom:2.4rem;}
+.section-head .kicker{
+  display:inline-block;color:var(--accent-dark);font-weight:700;font-size:.82rem;
+  letter-spacing:2px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--primary-dark);line-height:1.35;}
+.section-head p{margin-top:.8rem;color:var(--ink-soft);}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------- 课程卡片 ---------- */
+.search-bar{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.search-bar input{
+  flex:1 1 260px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary);}
+.chip-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.course-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.6rem;}
+.course-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.course-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.course-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;}
+.course-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.course-card:hover .thumb img{transform:scale(1.05);}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:var(--accent);color:#3a2506;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;
+}
+.course-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.course-card h3{font-size:1.05rem;color:var(--ink);line-height:1.45;}
+.course-card p{font-size:.88rem;color:var(--ink-soft);flex:1;}
+.course-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;}
+.course-meta small{color:#7a8798;font-size:.8rem;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent-dark);}
+.like-btn.liked{background:var(--primary-light);border-color:var(--primary);color:var(--primary);font-weight:700;}
+.no-result{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- 特色 / 数据 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd4ee;}
+.feature .ico{
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-size:1.3rem;font-weight:800;margin-bottom:1rem;
+}
+.feature h3{font-size:1.08rem;margin-bottom:.5rem;color:var(--primary-dark);}
+.feature p{font-size:.9rem;color:var(--ink-soft);}
+
+/* ---------- 图文交替 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--primary-dark);margin-bottom:1rem;line-height:1.35;}
+.split p{color:var(--ink-soft);margin-bottom:.9rem;}
+.split ul{list-style:none;margin-top:1rem;display:grid;gap:.65rem;}
+.split ul li{padding-left:1.6rem;position:relative;font-size:.93rem;color:var(--ink-soft);}
+.split ul li::before{content:"✓";position:absolute;left:0;color:var(--accent-dark);font-weight:800;}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:1.8rem;}}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.9rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+.faq-item.open{border-color:#bcd4ee;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary);}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);flex:none;font-weight:800;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-soft);}
+
+/* ---------- 用户评价 ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.6rem;}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.9rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.quote p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.quote .who{display:flex;align-items:center;gap:.7rem;}
+.quote .avatar{
+  width:42px;height:42px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--primary),#5fa0dd);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.quote .who strong{font-size:.9rem;display:block;color:var(--ink);}
+.quote .who small{font-size:.78rem;color:#7a8798;}
+
+/* ---------- CTA 区 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 70%);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;bottom:-80px;width:280px;height:280px;border-radius:50%;
+  background:rgba(242,160,61,.22);
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.35;margin-bottom:.7rem;}
+.cta-band p{color:#d3e4f5;font-size:.95rem;}
+.cta-actions{display:flex;flex-direction:column;gap:.8rem;position:relative;z-index:2;}
+.cta-actions .btn-primary{background:var(--accent);border-color:var(--accent);color:#3a2506;}
+.cta-actions .btn-primary:hover{background:#fff;border-color:#fff;color:var(--primary-dark);}
+.copy-link{
+  background:transparent;border:2px solid rgba(255,255,255,.55);color:#fff;
+  border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.92rem;cursor:pointer;transition:all .2s;
+}
+.copy-link:hover{background:rgba(255,255,255,.15);}
+@media(max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+/* ---------- 页脚 ---------- */
+footer.site-footer{
+  background:#11243c;color:#b7c6d8;padding:3.2rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+footer p,footer li{font-size:.86rem;line-height:1.9;color:#a3b4c8;}
+footer ul{list-style:none;}
+footer a{color:#bcd0e6;}
+footer a:hover{color:var(--accent);}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.8rem;color:#8298b0;
+}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* ---------- 回到顶部 & Toast ---------- */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(20,60,110,.35);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,background .2s;z-index:120;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--accent-dark);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2633;color:#fff;padding:.7rem 1.4rem;border-radius:10px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .3s;z-index:200;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 收藏按钮 */
+.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent-dark);}
+.fav-btn.on{background:#fff4e6;border-color:var(--accent);color:var(--accent-dark);font-weight:700;}
+
+::selection{background:var(--accent);color:#3a2506;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="智汇学堂首页">
+      <span class="mark">智汇</span>
+      <span>智汇学堂</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#courses">免费课程</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#levels">分级体系</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#reviews">学员口碑</a></li>
+        <li><a href="#join" class="nav-cta">免费加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">国家一级二级免费在线</h1>
+        <p class="sub">智汇学堂把国家一级二级免费在线学习资源做成一条清晰的学习路径：从基础课程到进阶训练，从在线讲义到随堂测评，全部免费开放，帮助学习者在任何设备上稳定进步。</p>
+        <div class="hero-tags">
+          <span>免费在线听课</span>
+          <span>分级课程体系</span>
+          <span>随堂练习反馈</span>
+          <span>移动端友好</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-primary">立即选课学习</a>
+          <a href="#levels" class="btn btn-ghost">了解分级体系</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="学员在电脑前进行国家一级二级免费在线课程学习" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+    <div class="container hero-stats">
+      <div><strong>86,000+</strong><em>累计在线学习人次</em></div>
+      <div><strong>1,200+</strong><em>免费在线课时</em></div>
+      <div><strong>4.8 / 5</strong><em>学员课程满意度</em></div>
+    </div>
+  </section>
+
+  <!-- 课程 -->
+  <section id="courses" class="alt-bg" aria-labelledby="courses-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">免费课程库</span>
+        <h2 id="courses-title">国家一级二级免费在线课程精选</h2>
+        <p>课程按难度与主题分栏编排，支持关键词搜索与标签筛选。所有课程均可免费在线学习，学习进度会在本地自动保留。</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="search" id="courseSearch" placeholder="搜索课程名称或主题，例如：写作、数学、职业素养" aria-label="搜索免费在线课程">
+        <button class="fav-btn" id="favFilter" type="button">只看已收藏</button>
+      </div>
+
+      <div class="chip-row" id="chipRow" role="group" aria-label="课程标签筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="基础" type="button">基础夯实</button>
+        <button class="chip" data-cat="进阶" type="button">进阶提升</button>
+        <button class="chip" data-cat="职业" type="button">职业素养</button>
+        <button class="chip" data-cat="考试" type="button">备考指导</button>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+
+        <article class="course-card" data-cat="基础" data-title="语文阅读理解基础训练 免费在线课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=640&q=70" alt="语文阅读理解基础训练免费在线课程的学习笔记与书籍" loading="lazy" width="640" height="400">
+            <span class="badge">免费</span>
+          </div>
+          <div class="body">
+            <h3>语文阅读理解基础训练</h3>
+            <p>从段落结构到主旨归纳，配合免费在线讲解与即时练习，帮助学习者建立稳定的阅读方法。</p>
+            <div class="course-meta">
+              <small>12 课时 · 在线学习</small>
+              <button class="like-btn" type="button" aria-label="点赞语文阅读理解课程">♡ <span>128</span></button>
+            </div>
+            <button class="fav-btn" type="button" aria-pressed="false" data-fav>☆ 收藏课程</button>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="基础" data-title="数学思维入门 免费在线课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=640&q=70" alt="数学思维入门国家二级免费在线课程中的演算与图形" loading="lazy" width="640" height="400">
+            <span class="badge">免费</span>
+          </div>
+          <div class="body">
+            <h3>数学思维入门</h3>
+            <p>用可视化例题讲清数感、规律与空间想象，适合刚开始接触系统数学训练的学习者。</p>
+            <div class="course-meta">
+              <small>10 课时 · 在线学习</small>
+              <button class="like-btn" type="button" aria-label="点赞数学思维入门课程">♡ <span>96</span></button>
+            </div>
+            <button class="fav-btn" type="button" aria-pressed="false" data-fav>☆ 收藏课程</button>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="进阶" data-title="写作表达进阶 免费在线课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=640&q=70" alt="写作表达进阶免费在线课程中的笔与手写稿纸" loading="lazy" width="640" height="400">
+            <span class="badge">免费</span>
+          </div>
+          <div class="body">
+            <h3>写作表达进阶</h3>
+            <p>围绕议论文与说明文展开，提供范文拆解、在线互评与改写建议，让表达更有条理。</p>
+            <div class="course-meta">
+              <small>15 课时 · 在线学习</small>
+              <button class="like-btn" type="button" aria-label="点赞写作表达进阶课程">♡ <span>204</span></button>
+            </div>
+            <button class="fav-btn" type="button" aria-pressed="false" data-fav>☆ 收藏课程</button>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="进阶" data-title="科学探究与实验 免费在线课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=640&q=70" alt="科学探究与实验免费在线课程中的实验器材场景" loading="lazy" width="640" height="400">
+            <span class="badge">免费</span>
+          </div>
+          <div class="body">
+            <h3>科学探究与实验</h3>
+            <p>以观察、假设、验证为主线，结合在线演示实验，培养严谨的探究习惯与记录能力。</p>
+            <div class="course-meta">
+              <small>9 课时 · 在线学习</small>
+              <button class="like-btn" type="button" aria-label="点赞科学探究与实验课程">♡ <span>87</span></button>
+            </div>
+            <button class="fav-btn" type="button" aria-pressed="false" data-fav>☆ 收藏课程</button>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="职业" data-title="职场沟通与协作 免费在线课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="职场沟通与协作免费在线课程中的团队会议" loading="lazy" width="640" height="400">
+            <span class="badge">免费</span>
+          </div>
+          <div class="body">
+            <h3>职场沟通与协作</h3>
+            <p>覆盖表达结构、会议沟通与跨部门协作，配在线情景练习，帮助学习者把知识用起来。</p>
+            <div class="course-meta">
+              <small>11 课时 · 在线学习</small>
+              <button class="like-btn" type="button" aria-label="点赞职场沟通与协作课程">♡ <span>176</span></button>
+            </div>
+            <button class="fav-btn" type="button" aria-pressed="false" data-fav>☆ 收藏课程</button>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="考试" data-title="备考规划与时间管理 免费在线课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=640&q=70" alt="备考规划与时间管理免费在线课程中的学习计划与桌面" loading="lazy" width="640" height="400">
+            <span class="badge">免费</span>
+          </div>
+          <div class="body">
+            <h3>备考规划与时间管理</h3>
+            <p>讲解如何拆解目标、安排复习节奏并在线自测，让备考过程更有掌控感。</p>
+            <div class="course-meta">
+              <small>8 课时 · 在线学习</small>
+              <button class="like-btn" type="button" aria-label="点赞备考规划与时间管理课程">♡ <span>143</span></button>
+            </div>
+            <button class="fav-btn" type="button" aria-pressed="false" data-fav>☆ 收藏课程</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的课程，请更换关键词或切换标签再试。</p>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">平台优势</span>
+        <h2 id="features-title">为什么选择智汇学堂的免费在线学习</h2>
+        <p>国家一级二级免费在线学习并不意味着降低标准。我们把内容质量、学习体验与可持续性放在一起考虑。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">课</div>
+          <h3>分级课程体系</h3>
+          <p>课程按基础、进阶、职业与考试四条线编排，学习者可以根据自身程度选择入口，学习路径清晰可循。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">免</div>
+          <h3>真免费在线开放</h3>
+          <p>核心课时全部免费在线开放，不设隐藏门槛；讲义、练习与测评同步提供，学习体验完整。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">练</div>
+          <h3>随堂练习与反馈</h3>
+          <p>每节课后附在线练习与解析，答题后即时看到对错与思路，帮助学习者及时修正理解偏差。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">移</div>
+          <h3>多端稳定访问</h3>
+          <p>页面以移动端优先设计，在手机、平板与桌面浏览器上都能顺畅浏览，通勤碎片时间也能学。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分级体系 -->
+  <section id="levels" class="alt-bg" aria-labelledby="levels-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">分级体系</span>
+        <h2 id="levels-title">国家一级二级免费在线学习路径说明</h2>
+        <p>针对不同基础的学习者，我们提供两条相互衔接的在线学习主线，既可以单独完成，也可以逐级递进。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="学生使用笔记与教材进行国家一级二级免费在线分级学习的场景" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h2>从基础巩固到能力提升</h2>
+          <p>一级课程侧重基础概念与学习方法，帮助学习者补齐知识断点；二级课程强调综合应用与自主思考，引导学习者把知识迁移到真实任务中。</p>
+          <p>两条主线都配套免费在线讲义、课后练习与阶段测评，学习者完成阶段任务后可获得学习记录反馈，便于调整后续节奏。</p>
+          <ul>
+            <li>一级：基础概念梳理，建立稳定学习习惯</li>
+            <li>二级：综合应用训练，提升分析与表达能力</li>
+            <li>衔接：阶段测评定位薄弱点，再回到对应课时巩固</li>
+            <li>延伸：职业素养与备考规划课程并行可选</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faq-title">关于免费在线学习的常见疑问</h2>
+        <p>整理学习者最关心的问题，帮助你更快开始国家一级二级免费在线学习。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费在线课程是否包含全部课时？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心课时全部免费在线开放，包含视频讲解、讲义与随堂练习。部分拓展资料按需逐步上线，基础学习不受影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一级和二级课程需要按顺序学吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议按顺序学习，但并非强制。已完成一级内容的学习者可以直接进入二级；基础较好的学习者也可以通过阶段测评定位入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上学习体验如何？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式设计，课程卡片、筛选与练习模块会随屏幕宽度自动调整，手机端同样可以顺畅完成学习流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">学习记录会保存吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>课程收藏状态在当前浏览器本地保存，关闭页面后再次访问仍可看到已收藏课程，便于持续跟进学习进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程适合哪些学习者？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合希望系统梳理基础知识、提升综合能力的在校学习者与在职人群。课程内容从入门讲起，不要求提前具备专业背景。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学员口碑 -->
+  <section id="reviews" class="alt-bg" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">学员口碑</span>
+        <h2 id="reviews-title">他们在智汇学堂完成免费在线学习</h2>
+        <p>来自不同城市、不同起点的学习者，用各自的节奏完成了国家一级二级免费在线学习计划。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>“一级课程把基础讲得很细，课后练习当场就能看到解析。坚持了两个月，阅读和写作的条理明显清楚了。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><strong>林同学</strong><small>高中在读 · 杭州</small></div></div>
+        </div>
+        <div class="quote">
+          <p>“下班后用手机看二级课程，页面在手机上排版很顺，收藏功能让我第二天能接着学，碎片时间也能用起来。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><strong>周女士</strong><small>职场新人 · 成都</small></div></div>
+        </div>
+        <div class="quote">
+          <p>“备考规划课帮我重新排了复习表，免费在线测评也让我知道哪块最薄弱，学习不再盲目。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><strong>陈先生</strong><small>自学备考 · 武汉</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">今天就开始你的免费在线学习</h2>
+          <p>加入智汇学堂，选择一门国家一级二级免费在线课程，按自己的节奏完成第一节。不需要付费，不需要等待，收藏本页即可随时回来继续学习。</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#courses" class="btn btn-primary">挑选免费课程</a>
+          <button class="copy-link" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>智汇学堂</h3>
+        <p>智汇学堂是专注国家一级二级免费在线学习的在线教育平台，提供免费课程、讲义与练习，坚持内容可靠、体验顺畅、持续开放。</p>
+      </div>
+      <div>
+        <h3>学习入口</h3>
+        <ul>
+          <li><a href="#courses">免费课程库</a></li>
+          <li><a href="#levels">分级体系</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#reviews">学员口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>课程方向</h3>
+        <ul>
+          <li><a href="#courses">基础夯实课程</a></li>
+          <li><a href="#courses">进阶提升课程</a></li>
+          <li><a href="#courses">职业素养课程</a></li>
+          <li><a href="#courses">备考指导课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-800-2026</li>
+          <li>学习支持：support@zhihuixuetang.example</li>
+          <li>服务时间：周一至周日 9:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 智汇学堂 · 国家一级二级免费在线学习平台</span>
+      <span>内容仅供学习交流，课程信息以页面展示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 820){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 课程搜索 + 标签筛选 */
+  var searchInput = document.getElementById('courseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course-card'));
+  var noResult = document.getElementById('noResult');
+  var favFilter = document.getElementById('favFilter');
+  var favOnly = false;
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var cat = card.getAttribute('data-cat') || '';
+      var favBtn = card.querySelector('[data-fav]');
+      var isFav = favBtn && favBtn.classList.contains('on');
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchCat = currentCat === 'all' || cat === currentCat;
+      var matchFav = !favOnly || isFav;
+      var show = matchKw && matchCat && matchFav;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(favFilter){
+    favFilter.addEventListener('click', function(){
+      favOnly = !favOnly;
+      favFilter.classList.toggle('on', favOnly);
+      favFilter.textContent = favOnly ? '显示全部课程' : '只看已收藏';
+      applyFilter();
+    });
+  }
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(span.textContent, 10) || 0;
+      span.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这门课程' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 + 本地保存 */
+  var STORAGE_KEY = 'zhxt_fav_courses_v1';
+  var favState = {};
+  try{
+    favState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
+  }catch(e){ favState = {}; }
+
+  function saveFav(){
+    try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(favState)); }catch(e){}
+  }
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    var card = btn.closest('.course-card');
+    var title = card ? card.getAttribute('data-title') : '';
+    function render(){
+      var on = !!favState[title];
+      btn.classList.toggle('on', on);
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏课程';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    render();
+    btn.addEventListener('click', function(){
+      favState[title] = !favState[title];
+      if(!favState[title]) delete favState[title];
+      saveFav();
+      render();
+      showToast(favState[title] ? '已收藏，可在“只看已收藏”中查看' : '已取消收藏');
+      applyFilter();
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        copyBtn.textContent = '已复制 ✓';
+        showToast('页面链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动选择地址栏链接');
+        });
+      }else{
+        var tmp = document.createElement('textarea');
+        tmp.value = url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动选择地址栏链接'); }
+        document.body.removeChild(tmp);
+      }
+    });
+  }
+
+  /* FAQ 展开折叠（手风琴） */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oa = other.querySelector('.faq-a');
+        var oq = other.querySelector('.faq-q');
+        if(oa) oa.style.maxHeight = '0px';
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
